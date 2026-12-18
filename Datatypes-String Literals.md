@@ -19,3 +19,4 @@ print(string)
 <img width="280" height="47" alt="image" src="https://github.com/user-attachments/assets/70cac652-3ba3-43b7-b1b2-83f67e917366" />
 
 ## Result
+Thus, the Python program was executed successfully, and the expected output was obtained.
